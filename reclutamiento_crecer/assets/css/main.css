@@ -1,0 +1,353 @@
+:root {
+    --azul-principal: #002f7f;
+    --azul-oscuro: #001f55;
+    --amarillo: #ffd400;
+    --blanco: #ffffff;
+    --gris-fondo: #f4f6f9;
+    --texto: #1f2937;
+    --error: #d93025;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--gris-fondo);
+    color: var(--texto);
+}
+
+.login-page {
+    min-height: calc(100vh - 50px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 520px;
+    background: var(--blanco);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.login-header {
+    background: var(--azul-principal);
+    color: var(--amarillo);
+    padding: 32px 42px;
+    text-transform: uppercase;
+}
+
+.login-header h1 {
+    margin: 0 0 16px;
+    font-size: 36px;
+    line-height: 1.05;
+    text-align: center;
+}
+
+.login-header ul {
+    margin: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.login-body {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.wordpress-logo {
+    width: 74px;
+    height: 74px;
+    border: 4px solid var(--azul-principal);
+    border-radius: 50%;
+    color: var(--azul-principal);
+    font-size: 48px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+form {
+    width: 100%;
+    max-width: 310px;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #cfd4dc;
+    font-size: 14px;
+}
+
+.password-wrapper {
+    display: flex;
+}
+
+.password-wrapper input {
+    flex: 1;
+}
+
+.toggle-password {
+    width: 42px;
+    border: 1px solid #cfd4dc;
+    border-left: 0;
+    background: #f9fafb;
+    cursor: pointer;
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-size: 12px;
+}
+
+.btn-login {
+    background: var(--amarillo);
+    border: none;
+    padding: 9px 16px;
+    font-weight: bold;
+    color: var(--azul-oscuro);
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    filter: brightness(0.95);
+}
+
+.forgot-link {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--azul-principal);
+    text-decoration: none;
+}
+
+.login-error {
+    width: 100%;
+    max-width: 310px;
+    background: #fdecea;
+    color: var(--error);
+    border: 1px solid #f5c2c0;
+    padding: 10px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.field-error {
+    display: block;
+    color: var(--error);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.site-footer {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .login-header h1 {
+        font-size: 30px;
+    }
+
+    .login-header {
+        padding: 28px;
+    }
+}
+
+/* Móvil */
+@media (max-width: 480px) {
+    .login-page {
+        padding: 0;
+        align-items: stretch;
+    }
+
+    .login-card {
+        max-width: none;
+        min-height: 100vh;
+    }
+
+    .login-header {
+        padding: 24px;
+    }
+
+    .login-header h1 {
+        font-size: 26px;
+    }
+
+    .login-body {
+        padding: 24px 18px;
+    }
+
+    form {
+        max-width: 100%;
+    }
+
+    .login-options {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-login {
+        width: 100%;
+    }
+}
+
+.portal-page {
+    min-height: calc(100vh - 50px);
+    background: var(--azul-principal);
+}
+
+.portal-header {
+    background: var(--amarillo);
+    padding: 32px 48px;
+}
+
+.portal-header h1 {
+    margin: 0;
+    color: var(--azul-principal);
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.jobs-section {
+    padding: 70px 48px;
+}
+
+.jobs-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+}
+
+.job-card {
+    background: #001b4d;
+    color: var(--blanco);
+    border-radius: 12px;
+    padding: 36px 28px;
+    text-align: center;
+    min-height: 280px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.job-icon {
+    color: var(--amarillo);
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+
+.job-card h2 {
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 14px;
+}
+
+.job-card p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .jobs-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+    .portal-header {
+        padding: 24px;
+    }
+
+    .portal-header h1 {
+        font-size: 26px;
+    }
+
+    .jobs-section {
+        padding: 36px 20px;
+    }
+
+    .jobs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.portal-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.portal-user {
+    margin: 8px 0 0;
+    color: var(--azul-principal);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.btn-logout {
+    background: var(--azul-principal);
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.btn-logout:hover {
+    background: var(--azul-oscuro);
+}
+
+@media (max-width: 600px) {
+    .portal-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-logout {
+        width: 100%;
+        text-align: center;
+    }
+}
