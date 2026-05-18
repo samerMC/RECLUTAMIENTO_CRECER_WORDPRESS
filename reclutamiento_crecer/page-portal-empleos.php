@@ -31,13 +31,36 @@ get_header();
     </section>
 
     <section class="jobs-section" aria-label="Categorías de empleos disponibles">
+        <div class="jobs-carousel" id="jobsCarousel">
 
-        <div class="jobs-grid">
-            <?php get_template_part('template-parts/empleo', 'atencion-cliente'); ?>
-            <?php get_template_part('template-parts/empleo', 'contabilidad'); ?>
-            <?php get_template_part('template-parts/empleo', 'tecnologia'); ?>
+            <button class="carousel-arrow carousel-arrow-left" id="carouselPrev" aria-label="Anterior">
+                &#10094;
+            </button>
+
+            <div class="carousel-stage">
+                <div class="carousel-item">
+                    <?php get_template_part('template-parts/empleo', 'atencion-cliente'); ?>
+                </div>
+
+                <div class="carousel-item">
+                    <?php get_template_part('template-parts/empleo', 'contabilidad'); ?>
+                </div>
+
+                <div class="carousel-item">
+                    <?php get_template_part('template-parts/empleo', 'tecnologia'); ?>
+                </div>
+            </div>
+
+            <button class="carousel-arrow carousel-arrow-right" id="carouselNext" aria-label="Siguiente">
+                &#10095;
+            </button>
         </div>
 
+        <div class="carousel-dots" id="carouselDots">
+            <button class="carousel-dot" data-index="0" aria-label="Ir al slide 1"></button>
+            <button class="carousel-dot" data-index="1" aria-label="Ir al slide 2"></button>
+            <button class="carousel-dot" data-index="2" aria-label="Ir al slide 3"></button>
+        </div>
     </section>
 </main>
 

@@ -40,10 +40,6 @@ get_header();
 
         <div class="login-header">
             <h1>RECLUTAMIENTO<br>CRECER</h1>
-            <ul>
-                <li>Temas y plugins</li>
-                <li>Diseño responsive del sitio y uso de SEO</li>
-            </ul>
         </div>
 
         <div class="login-body">

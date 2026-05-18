@@ -22,6 +22,14 @@ function rc_cargar_assets() {
         '1.0',
         true
     );
+
+    wp_enqueue_script(
+        'rc-portal-carousel-js',
+        get_template_directory_uri() . '/assets/js/portal-carousel.js',
+        array(),
+        '1.0',
+        true
+    );
 }
 add_action('wp_enqueue_scripts', 'rc_cargar_assets');
 

@@ -248,7 +248,145 @@ input[type="text"] {
 }
 
 .jobs-section {
-    padding: 70px 48px;
+    padding: 60px 30px 40px;
+}
+
+/* Carrusel */
+.jobs-carousel {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.carousel-stage {
+    position: relative;
+    width: 100%;
+    max-width: 1050px;
+    height: 360px;
+}
+
+.carousel-item {
+    position: absolute;
+    top: 0;
+    width: 31%;
+    opacity: 0;
+    transition: all 0.45s ease;
+    pointer-events: none;
+}
+
+.carousel-item .job-card {
+    min-height: 320px;
+}
+
+/* Izquierda */
+.carousel-item.is-prev {
+    left: 0;
+    transform: scale(0.92);
+    opacity: 0.85;
+    z-index: 1;
+}
+
+/* Centro activo */
+.carousel-item.is-active {
+    left: 50%;
+    transform: translateX(-50%) scale(1.04);
+    opacity: 1;
+    z-index: 3;
+}
+
+/* Derecha */
+.carousel-item.is-next {
+    right: 0;
+    transform: scale(0.92);
+    opacity: 0.85;
+    z-index: 1;
+}
+
+.carousel-arrow {
+    background: transparent;
+    border: none;
+    color: var(--blanco);
+    font-size: 48px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 10px;
+    transition: 0.2s ease;
+}
+
+.carousel-arrow:hover {
+    transform: scale(1.12);
+    color: var(--amarillo);
+}
+
+.carousel-dots {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.carousel-dot.active {
+    background: var(--blanco);
+    transform: scale(1.2);
+}
+
+/* Tarjetas */
+.job-card {
+    background: #001b4d;
+    color: var(--blanco);
+    border-radius: 12px;
+    padding: 36px 28px;
+    text-align: center;
+    min-height: 280px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.job-icon {
+    color: var(--amarillo);
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+
+.job-card h2 {
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 14px;
+}
+
+.job-card p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .carousel-stage {
+        height: 340px;
+    }
+
+    .carousel-item {
+        width: 42%;
+    }
+
+    .portal-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 }
 
 .jobs-grid {
@@ -304,11 +442,56 @@ input[type="text"] {
     }
 
     .jobs-section {
-        padding: 36px 20px;
+        padding: 30px 12px;
     }
 
-    .jobs-grid {
-        grid-template-columns: 1fr;
+    .jobs-carousel {
+        gap: 8px;
+    }
+
+    .carousel-stage {
+        height: 360px;
+    }
+
+    .carousel-item {
+        width: 82%;
+    }
+
+    .carousel-item.is-prev {
+        left: -8%;
+        transform: scale(0.82);
+        opacity: 0.25;
+    }
+
+    .carousel-item.is-active {
+        left: 50%;
+        transform: translateX(-50%) scale(1);
+        opacity: 1;
+    }
+
+    .carousel-item.is-next {
+        right: -8%;
+        transform: scale(0.82);
+        opacity: 0.25;
+    }
+
+    .carousel-arrow {
+        font-size: 36px;
+        padding: 4px;
+    }
+
+    .btn-logout {
+        width: 100%;
+        text-align: center;
+    }
+
+    .job-card {
+        min-height: 300px;
+        padding: 28px 20px;
+    }
+
+    .job-card h2 {
+        font-size: 20px;
     }
 }
 
